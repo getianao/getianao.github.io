@@ -19,10 +19,8 @@ html {
 }
 
 body {
-  font-family: "Source Han Sans SC", "Noto Sans CJK SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
   color: var(--text);
   background: var(--bg);
-  /* line-height: 1.54; */
   letter-spacing: 0;
 }
 

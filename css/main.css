@@ -22,8 +22,8 @@ body {
   font-family: "Source Han Sans SC", "Noto Sans CJK SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
   color: var(--text);
   background: var(--bg);
-  line-height: 1.6;
-  letter-spacing: 0.1px;
+  /* line-height: 1.54; */
+  letter-spacing: 0;
 }
 
 .top-nav {
@@ -49,7 +49,7 @@ body {
   font-weight: 600;
   color: var(--text);
   text-decoration: none;
-  letter-spacing: 0.3px;
+  letter-spacing: 0.1px;
 }
 
 .nav-links {
@@ -189,7 +189,7 @@ span.me {
   margin-top: 6px;
   font-weight: 600;
   color: rgba(117, 32, 125, 0.78);
-  letter-spacing: 0.3px;
+  letter-spacing: 0;
   /* text-transform: uppercase; */
   font-size: 0.8rem;
 }
@@ -222,7 +222,7 @@ span.me {
   color: var(--accent);
   text-align: center;
   align-self: center;
-  letter-spacing: 0.3px;
+  letter-spacing: 0;
   font-size: 1rem;
   display: flex;
   flex-direction: column;
@@ -245,7 +245,7 @@ span.me {
   border-radius: 2px;
   font-size: 0.68rem;
   font-weight: 600;
-  letter-spacing: 0.2px;
+  letter-spacing: 0;
   text-transform: uppercase;
   color: rgba(117, 32, 125, 0.78);
   background: rgba(117, 32, 125, 0.05);
@@ -350,8 +350,7 @@ li {
   font-weight: 600;
   color: var(--accent);
   min-width: 62px;
-  text-transform: uppercase;
-  letter-spacing: 0.4px;
+  letter-spacing: 0;
 }
 
 footer {

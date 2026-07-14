@@ -15,7 +15,7 @@
 }
 
 html {
-  font-size: 16px;
+  font-size: 15px;
 }
 
 body {
@@ -95,6 +95,7 @@ h3 {
 p {
   margin: 0 0 12px 0;
   color: var(--muted);
+  font-size: 0.95rem;
 }
 
 small,
@@ -139,7 +140,7 @@ small,
 }
 
 .profile-info p {
-  font-size: 0.98rem;
+  font-size: 0.95rem;
 }
 
 .profile-links {
@@ -175,24 +176,31 @@ small,
   border-color: var(--accent);
 }
 
+.award-text .link-body,
+.award-text .link-body:hover {
+  color: inherit;
+  border-color: currentColor;
+}
+
 span.me {
   font-weight: 600;
   color: var(--text);
 }
 
 .award-text {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
+  display: block;
   margin-top: 6px;
   font-weight: 600;
   color: rgba(117, 32, 125, 0.78);
   letter-spacing: 0;
+  line-height: 1.6;
   /* text-transform: uppercase; */
   font-size: 0.8rem;
 }
 
 .award-text i {
+  display: inline-block;
+  margin-right: 6px;
   font-size: 1rem;
   color: rgba(117, 32, 125, 0.8);
 }

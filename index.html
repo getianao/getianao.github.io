@@ -93,7 +93,12 @@
             <a class="link-other" href="https://www.linkedin.com/in/tianaoge/">
               <i class="fab fa-linkedin fa-1x" aria-hidden="true"></i>LinkedIn
             </a>
-            <a class="link-other" href="resources/TianaoGe_PhD_Resume.pdf">
+            <a class="link-other" href="resources/TianaoGe_PhD_Resume.pdf"
+               onclick="gtag('event', 'resume_click', {
+                 'link_url': this.href,
+                 'link_text': 'Resume',
+                 'file_name': 'TianaoGe_PhD_Resume.pdf'
+               });">
               <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>Resume
             </a>
           </p>

@@ -409,7 +409,8 @@ span.me {
 .ccf-tag {
   display: inline-flex;
   align-items: center;
-  margin-left: 6px;
+  margin-left: 0px;
+  margin-right: 2px;
   padding: 0px 6px;
   border-radius: 2px;
   font-size: 0.68rem;
